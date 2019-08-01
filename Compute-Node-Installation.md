@@ -25,7 +25,7 @@
     * Run the following commands
         * `sudo mkdir /data`
         * `sudo rm -rf /home/*`
-    * Add the following lines to _/etc/fstab_
+    * Add the following lines to _/etc/fstab_ (change IP if necessary)
       ```
       10.0.0.1:/home /home nfs rsize=8192,wsize=8192,timeo=8,nolock 0 0
       10.0.0.1:/data /data nfs rsize=8192,wsize=8192,timeo=8,nolock 0 0
