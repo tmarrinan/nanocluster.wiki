@@ -51,3 +51,5 @@
         UUID=e087e709-20f9-42a4-a4dc-d74544c490a6   /data   ext4   defaults   0   2
         ```
    * Reboot
+
+**NEXT>** [Compute Node Installation](Compute-Node-Installation)
