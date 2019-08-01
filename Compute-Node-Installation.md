@@ -72,4 +72,31 @@
         ff02::1 ip6-allnodes
         ff02::2 ip6-allrouters
         ```
-8. Configure 
+8. Configure passwordless SSH
+   * Edit _/etc/pam.d/sshd_
+      * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
+   * SSH from head node into compute node (adds node to list of known hosts)
+      * Exit once successful
+9. Configure shared X server
+   * Copy the last line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
+      * Line in _/etc/passwd_ should look something like:
+
+        `startup:x:1001:1001:,,,:/home/startup:/bin/bash`
+      * Line in _/etc/shadow_ should look something like:
+
+        `startup:$6$IJGHrijwhgisjgsg$LLKSJNRgljkfsngl/jzsnfglLJKNFL/JKlwjfhg/:18064:0:99999:7:::`
+      * Line in _/etc/group_ should look something like:
+
+        `startup:x:1001:`
+   * Add startup user to groups audio, video, and gdm by running the following commands
+      * `sudo usermod -a -G audio startup`
+      * `sudo usermod -a -G video startup`
+      * `sudo usermod -a -G gdm startup`
+   * Automatically log in startup on boot
+      * Run command `sudo systemctl edit getty@tty1` and add the following to edit the default text terminal's configuration
+        ```
+        [Service]
+        ExecStart=
+        ExecStart=-/sbin/agetty -a startup --noclear %I $TERM
+        ```
+   * Reboot
