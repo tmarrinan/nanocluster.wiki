@@ -100,3 +100,9 @@
         ExecStart=-/sbin/agetty -a startup --noclear %I $TERM
         ```
    * Reboot
+10. Add CUDA to all users' environments
+   * Edit /etc/environment
+      * Add `:/usr/local/cuda/bin` to end of PATH
+      * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
+
+***
