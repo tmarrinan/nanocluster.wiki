@@ -48,4 +48,28 @@
             address 10.0.0.2
             netmask 255.255.255.0
         ```
-   * H
+   * Reboot
+   * Configure hostnames for compute nodes
+      * Insert IP and name combos for head node and all other compute nodes to _/etc/hosts_ after localhost but before IPv6 capable hosts
+
+        Example:
+        ```
+        127.0.0.1	localhost
+        127.0.1.1	jet-01
+        10.0.0.1        jet
+        10.0.0.3        jet-02
+        10.0.0.4        jet-03
+        10.0.0.5        jet-04
+        10.0.0.6        jet-05
+        10.0.0.7        jet-06
+        10.0.0.8        jet-07
+        10.0.0.9        jet-08
+
+        # The following lines are desirable for IPv6 capable hosts
+        ::1     ip6-localhost ip6-loopback
+        fe00::0 ip6-localnet
+        ff00::0 ip6-mcastprefix
+        ff02::1 ip6-allnodes
+        ff02::2 ip6-allrouters
+        ```
+8. Configure 
