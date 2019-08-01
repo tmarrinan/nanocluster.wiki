@@ -155,7 +155,7 @@
      fi
      ```
 10. Add CUDA to all users' environments
-   * Edit /etc/environment
+   * Edit _/etc/environment_
       * Add `:/usr/local/cuda/bin` to end of PATH
       * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
 
