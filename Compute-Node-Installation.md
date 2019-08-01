@@ -31,4 +31,21 @@
      10.0.0.1:/data /data nfs rsize=8192,wsize=8192,timeo=8,nolock 0 0
      ```
    * Manually configure IP to be on the same subnet
-      * 
+      * Edit _/etc/network/interfaces_
+
+        change:
+        ```
+        source-directory /etc/network/interfaces.d
+        ```
+        to:
+        ```
+        source /etc/network/interfaces.d/*
+        ```
+      * Create file _/etc/network/interfaces.d/eth0_ with the following contents (change IP if necessary - each node must have unique IP)
+        ```
+        auto eth0
+        iface eth0 inet static
+            address 10.0.0.2
+            netmask 255.255.255.0
+        ```
+   * H
