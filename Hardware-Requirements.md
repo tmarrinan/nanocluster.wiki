@@ -9,3 +9,5 @@
 * M2 hex nut: [Digi-Key RPC7084-ND](https://www.digikey.com/products/en?keywords=RPC7084-ND)
 * 5mm M2 wafer head screw: [50 pack](https://www.amazon.com/dp/B01ILW3W1W)
 * 5mm M3 wafer head screw: [50 pack](https://www.amazon.com/dp/B073R7BTD8)
+
+_Note: products linked to are just examples. Numbers of required SD cards, spacers, screws, and nuts will depend on size of the cluster._
