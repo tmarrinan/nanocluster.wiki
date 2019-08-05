@@ -134,7 +134,17 @@
     * Copy _~/.ssh/id_rsa.pub_ to _~/.ssh/authorized_keys_
     * Edit _/etc/pam.d/sshd_
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
-9. Create a dummy account (_startup_) for compute nodes that will automatically log in and start X
+9. Set up NTP time server
+    * Run `sudo dpkg-reconfigure tzdata`
+        * Select 'None of the above' --> 'UTC'
+    * Add the following to _/etc/ntp.conf_ to provide your current local time as a default should you temporarily (or permanently) lose Internet connectivity
+      ```
+      server 127.127.1.0
+      fudge 127.127.1.0 stratum 10
+      ```
+    * Restart NTP by running the following command
+        * `sudo /etc/init.d/ntp restart`
+10. Create a dummy account (_startup_) for compute nodes that will automatically log in and start X
     * Run the following commands
         * `sudo adduser startup` &emsp; choose a password (can leave other fields blank)
         * `su startup` &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; enter startup's password
@@ -161,7 +171,7 @@
         echo "already configured for x server at $DISPLAY"
       fi
       ```
-10. Add CUDA to all users' environments
+11. Add CUDA to all users' environments
     * Edit _/etc/environment_
         * Add `:/usr/local/cuda/bin` to end of PATH
         * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
