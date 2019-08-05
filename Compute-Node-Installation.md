@@ -11,11 +11,18 @@
     * `sudo apt-get update`
     * `sudo apt-get upgrade`
 5. Install additional software
+    * NTP: `sudo-apt-get install ntp`
     * Curl: `sudo apt-get install curl`
     * MPICH: `sudo apt-get install mpich libmpich12 libmpich-dev mpich-doc`
     * CMake: `sudo apt-get install cmake cmake-curses-gui cmake-data`
+    * Python Package Installer: `sudo apt-get install python-pip python3-pip`
     * OpenGL stuff: `sudo apt-get install mesa-utils`
     * GLFW: `sudo apt-get install libglfw3 libglfw3-dev libglfw3-doc`
+    * Glad: run the following commands
+        * `pip install glad`
+        * ```
+          sudo python -m glad --profile core --generator c --spec gl --out-path /usr/local
+          ```
 6. Switch from graphic mode to text-based mode
     * Run the following command
         * `sudo systemctl set-default multi-user.target`
@@ -77,7 +84,8 @@
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
     * SSH from head node into compute node (adds node to list of known hosts)
         * Exit once successful
-9. Configure shared X server
+9. NTP
+10. Configure shared X server
     * Copy the last line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
         * Line in _/etc/passwd_ should look something like:
 
@@ -100,7 +108,7 @@
           ExecStart=-/sbin/agetty -a startup --noclear %I $TERM
           ```
     * Reboot
-10. Add CUDA to all users' environments
+11. Add CUDA to all users' environments
     * Edit _/etc/environment_
         * Add `:/usr/local/cuda/bin` to end of PATH
         * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
