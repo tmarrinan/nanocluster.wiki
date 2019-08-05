@@ -87,7 +87,7 @@
 9. Setup NTP time client
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
-    * Add the following to _/etc/ntp.conf_ to base time off of head node's clock
+    * Add the following to _/etc/ntp.conf_ to base time off of head node's clock (change IP if necessary)
       ```
       server 10.0.0.1 iburst
       ```
