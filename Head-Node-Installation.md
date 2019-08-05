@@ -17,8 +17,12 @@
     * Curl: `sudo apt-get install curl`
     * MPICH: `sudo apt-get install mpich libmpich12 libmpich-dev mpich-doc`
     * CMake: `sudo apt-get install cmake cmake-curses-gui cmake-data`
+    * Python Package Installer: `sudo apt-get install python-pip python3-pip`
     * OpenGL stuff: `sudo apt-get install mesa-utils`
     * GLFW: `sudo apt-get install libglfw3 libglfw3-dev libglfw3-doc`
+    * Glad: run the following commands
+        * `pip install glad`
+        * `sudo python -m glad --profile core --generator c --spec gl --out-path /usr/local`
 6. Move _/home_ to SSD and create _/data_
     * Plug in SSD (via USB to SSD adapter)
     * Open GParted Partition Editor
