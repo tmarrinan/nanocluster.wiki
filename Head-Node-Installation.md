@@ -34,6 +34,7 @@
         * `sudo mv ~/glad/include/glad /usr/local/include`
         * `sudo mv ~/glad/include/KHR /usr/local/include`
         * `sudo mv ~/glad/libglad.a /usr/local/lib`
+        * `rm -rf ~/glad`
 6. Move _/home_ to SSD and create _/data_
     * Plug in SSD (via USB to SSD adapter)
     * Open GParted Partition Editor
