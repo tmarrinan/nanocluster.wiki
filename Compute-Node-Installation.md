@@ -87,7 +87,25 @@
 9. Setup NTP time client
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
-    * 
+    * Add the following to _/etc/ntp.conf_ to base time off of head node's clock
+      ```
+      server 10.0.0.1 iburst
+      ```
+    * Remove the following lines in _/etc/ntp.conf_ by commenting out with a `#` character at the beginning of the line
+      ```
+      # Use servers from the NTP Pool Project. Approved by Ubuntu Technical Board
+      # on 2011-02-08 (LP: #104525). See http://www.pool.ntp.org/join.html for
+      # more information.
+      #server 0.ubuntu.pool.ntp.org
+      #server 1.ubuntu.pool.ntp.org
+      #server 2.ubuntu.pool.ntp.org
+      #server 3.ubuntu.pool.ntp.org
+ 
+      # Use Ubuntu's ntp server as a fallback.
+      #server ntp.ubuntu.com
+      ```
+    * Restart NTP by running the following command
+        * `sudo /etc/init.d/ntp restart`
 10. Configure shared X server
     * Copy the last line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
         * Line in _/etc/passwd_ should look something like:
