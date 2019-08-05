@@ -96,13 +96,13 @@
       # Use servers from the NTP Pool Project. Approved by Ubuntu Technical Board
       # on 2011-02-08 (LP: #104525). See http://www.pool.ntp.org/join.html for
       # more information.
-      #server 0.ubuntu.pool.ntp.org
-      #server 1.ubuntu.pool.ntp.org
-      #server 2.ubuntu.pool.ntp.org
-      #server 3.ubuntu.pool.ntp.org
+      #pool 0.ubuntu.pool.ntp.org iburst
+      #pool 1.ubuntu.pool.ntp.org iburst
+      #pool 2.ubuntu.pool.ntp.org iburst
+      #pool 3.ubuntu.pool.ntp.org iburst
  
       # Use Ubuntu's ntp server as a fallback.
-      #server ntp.ubuntu.com
+      #pool ntp.ubuntu.com
       ```
     * Restart NTP by running the following command
         * `sudo /etc/init.d/ntp restart`
