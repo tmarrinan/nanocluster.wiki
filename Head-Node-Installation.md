@@ -14,6 +14,7 @@
 5. Install additional software
     * GParted Partition Editor: `sudo apt-get install gparted`
     * NFS Server: `sudo apt-get install nfs-kernel-server`
+    * NTP: `sudo-apt-get install ntp`
     * Curl: `sudo apt-get install curl`
     * MPICH: `sudo apt-get install mpich libmpich12 libmpich-dev mpich-doc`
     * CMake: `sudo apt-get install cmake cmake-curses-gui cmake-data`
