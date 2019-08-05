@@ -134,7 +134,7 @@
     * Copy _~/.ssh/id_rsa.pub_ to _~/.ssh/authorized_keys_
     * Edit _/etc/pam.d/sshd_
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
-9. Set up NTP time server
+9. Setup NTP time server
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
     * Add the following to _/etc/ntp.conf_ to provide your current local time as a default should you temporarily (or permanently) lose Internet connectivity
