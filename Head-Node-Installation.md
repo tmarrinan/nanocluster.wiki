@@ -23,9 +23,17 @@
     * GLFW: `sudo apt-get install libglfw3 libglfw3-dev libglfw3-doc`
     * Glad: run the following commands
         * `pip install glad`
+        * `mkdir ~/glad`
+        * `sudo mkdir -p /usr/local/include`
+        * `sudo mkdir -p /usr/local/lib`
         * ```
-          sudo python -m glad --profile core --generator c --spec gl --out-path /usr/local
+          sudo python -m glad --profile core --generator c --spec gl --out-path ~/glad
           ```
+        * `gcc -c -fPIC src/glad.c -o glad.o`
+        * `ar rcs libglad.a glad.o`
+        * `sudo mv ~/glad/include/glad /usr/local/include`
+        * `sudo mv ~/glad/include/KHR /usr/local/include`
+        * `sudo mv ~/glad/libglad.a /usr/local/lib`
 6. Move _/home_ to SSD and create _/data_
     * Plug in SSD (via USB to SSD adapter)
     * Open GParted Partition Editor
