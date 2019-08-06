@@ -99,6 +99,7 @@
       ```
       prepend domain-name-servers 8.8.8.8;
       ```
+    * Reboot
 10. Setup NTP time client
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
