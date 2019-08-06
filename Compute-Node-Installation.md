@@ -95,7 +95,7 @@
     * SSH from head node into compute node (adds node to list of known hosts)
         * Exit once successful
 9. Configure DNS for shared Internet connection
-    * Add the following to _/etc/dhcp/dhclient.conf_ by uncommenting `prepend domain-name-servers` and adding server '8.8.8.8'
+    * Uncomment `prepend domain-name-servers` from _/etc/dhcp/dhclient.conf_ and add server '8.8.8.8' - line should look as follows
       ```
       prepend domain-name-servers 8.8.8.8;
       ```
