@@ -23,9 +23,7 @@
         * `mkdir ~/glad`
         * `sudo mkdir -p /usr/local/include`
         * `sudo mkdir -p /usr/local/lib`
-        * ```
-          python -m glad --profile core --generator c --spec gl --out-path ~/glad
-          ```
+        * `python -m glad --profile core --generator c --spec gl --out-path ~/glad`
         * `cd ~/glad`
         * `gcc -c -fPIC -I./include src/glad.c -o glad.o`
         * `ar rcs libglad.a glad.o`
