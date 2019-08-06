@@ -28,10 +28,12 @@
         * `sudo mkdir -p /usr/local/include`
         * `sudo mkdir -p /usr/local/lib`
         * ```
-          sudo python -m glad --profile core --generator c --spec gl --out-path ~/glad
+          python -m glad --profile core --generator c --spec gl --out-path ~/glad
           ```
-        * `gcc -c -fPIC src/glad.c -o glad.o`
+        * `cd ~/glad`
+        * `gcc -c -fPIC -I./include src/glad.c -o glad.o`
         * `ar rcs libglad.a glad.o`
+        * `cd -`
         * `sudo mv ~/glad/include/glad /usr/local/include`
         * `sudo mv ~/glad/include/KHR /usr/local/include`
         * `sudo mv ~/glad/libglad.a /usr/local/lib`
