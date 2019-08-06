@@ -94,7 +94,12 @@
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
     * SSH from head node into compute node (adds node to list of known hosts)
         * Exit once successful
-9. Setup NTP time client
+9. Configure DNS for shared Internet connection
+    * Add the following to _/etc/dhcp/dhclient.conf_ by uncommenting `prepend domain-name-servers` and adding server '8.8.8.8'
+      ```
+      prepend domain-name-servers 8.8.8.8;
+      ```
+10. Setup NTP time client
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
     * Add the following to _/etc/ntp.conf_ to base time off of head node's clock (change IP if necessary)
@@ -116,7 +121,7 @@
       ```
     * Restart NTP by running the following command
         * `sudo /etc/init.d/ntp restart`
-10. Configure shared X server
+11. Configure shared X server
     * Copy the last line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
         * Line in _/etc/passwd_ should look something like:
 
@@ -139,7 +144,7 @@
           ExecStart=-/sbin/agetty -a startup --noclear %I $TERM
           ```
     * Reboot
-11. Add CUDA to all users' environments
+12. Add CUDA to all users' environments
     * Edit _/etc/environment_
         * Add `:/usr/local/cuda/bin` to end of PATH
         * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
