@@ -121,7 +121,7 @@
     * Restart NTP by running the following command
         * `sudo /etc/init.d/ntp restart`
 11. Configure shared X server
-    * Copy the last line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
+    * Copy the line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
         * Line in _/etc/passwd_ should look something like:
 
           `startup:x:1001:1001:,,,:/home/startup:/bin/bash`
