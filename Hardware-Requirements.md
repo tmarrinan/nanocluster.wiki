@@ -1,5 +1,6 @@
 ### Hardware Requirements
 
+* Multi-USB Power Supply: [Anker PowerPort 6](https://www.amazon.com/dp/B00P936188)
 * USB to SSD: [Sabrent USB 3.0 to SSD adapter](https://www.amazon.com/dp/B011M8YACM)
 * SSD: [Western Digital 2TB SSD](https://www.newegg.com/p/N82E16820250089)
 * USB to Gigabit Ethernet: [Cable Matters USB 3.0 to Ethernet adapter](https://www.amazon.com/dp/B00BBD7NFU)
