@@ -1,7 +1,7 @@
 ### Hardware Requirements
 
 * Multi-USB Power Supply: [Anker PowerPort 6](https://www.amazon.com/dp/B00P936188?tag=tmarrinan-20)
-* Micro USB Cables: [Soundpie 1m Micro USB (3-pack)](https://www.amazon.com/dp/B01JRTSOHA?tag=tmarrinan-20)
+* Micro USB Cables: [Soundpie 1m Micro USB Cables (3-pack)](https://www.amazon.com/dp/B01JRTSOHA?tag=tmarrinan-20)
 * USB to SSD: [Sabrent USB 3.0 to SSD adapter](https://www.amazon.com/dp/B011M8YACM?tag=tmarrinan-20)
 * SSD: [Samsung 2TB SSD](https://www.amazon.com/dp/B07L31K2MK?tag=tmarrinan-20)
 * USB to Gigabit Ethernet: [Cable Matters USB 3.0 to Ethernet adapter](https://www.amazon.com/dp/B00BBD7NFU?tag=tmarrinan-20)
