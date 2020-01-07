@@ -13,7 +13,7 @@
 * 5mm M2 wafer head screws: [50 pack](https://www.amazon.com/dp/B01ILW3W1W?tag=tmarrinan-20)
 * 5mm M3 wafer head screws: [50 pack](https://www.amazon.com/dp/B073R7BTD8?tag=tmarrinan-20)
 
-_Note: products linked to are just examples. Numbers of required power supplies, SD cards, spacers, screws, and nuts will depend on size of the cluster._
+_Note: products linked to are just examples. Numbers of required power supplies, USB cables, SD cards, spacers, screws, and nuts will depend on size of the cluster._
 
 ***
 
