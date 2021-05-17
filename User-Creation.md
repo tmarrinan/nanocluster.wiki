@@ -2,7 +2,9 @@
 
 1. Add user on head node
     * Steps here...
-2. Configure user
+2. Add user on compute nodes
+    * Copy 
+3. Configure user
     * Selecting MPICH over OpenMPI
         * Create symlinks to mpich versions of mpi commands
           ```
