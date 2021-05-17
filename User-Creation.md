@@ -1,6 +1,6 @@
 ### User Creation
 
-1. Add user _newuser_on head node
+1. Add user _newuser_ on head node
     * `sudo adduser newuser`
 2. Add user _newuser_ on compute nodes
     * Copy the line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user from head node to compute node
