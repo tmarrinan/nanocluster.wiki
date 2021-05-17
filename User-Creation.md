@@ -1,7 +1,7 @@
 ### User Creation
 
-1. Add user on head node
-    * Steps here...
+1. Add user _newuser_on head node
+    * `sudo adduser newuser`
 2. Add user _newuser_ on compute nodes
     * Copy the line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user from head node to compute node
         * Line in _/etc/passwd_ should look something like:
@@ -19,7 +19,7 @@
         * `sudo usermod -a -G gdm newuser`
 3. Configure user
     * Create SSH Key and passwordless login
-        * `ssh-keygen -t rsa` (leave all fields blank)
+        * `ssh-keygen -t rsa -b 4096` (leave all fields blank)
         * copy ~/.ssh/id_rsa.pub to /.ssh/authorized_keys (should start with 'ssh-rsa' and end with username - leave off computer name)
     * Selecting MPICH over OpenMPI
         * Create symlinks to mpich versions of mpi commands
