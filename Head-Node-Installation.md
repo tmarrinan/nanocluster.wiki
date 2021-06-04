@@ -35,6 +35,7 @@
         * `sudo mv ~/glad/libglad.a /usr/local/lib`
         * `rm -rf ~/glad`
     * FreeType: `sudo apt-get install libfreetype6 libfreetype6-dev`
+    * Clustershell: `sudo apt-get install clustershell`
 6. Move _/home_ to SSD and create _/data_
     * Plug in SSD (via USB to SSD adapter)
     * Open GParted Partition Editor
