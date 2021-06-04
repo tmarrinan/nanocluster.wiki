@@ -97,7 +97,7 @@
     * Run the following commands to set up root user
         * `sudo -i`
         * `exit`
-        * `sudo passwd root` (choose password)
+        * `sudo passwd root` (use same password as head node)
     * Run the following commands to enable admin user to authenticate as root via SSH key
         * `su` (enter root password)
         * `cat /home/username/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys` (where `username` is the admin's username)
