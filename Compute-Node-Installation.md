@@ -100,6 +100,7 @@
         * `sudo passwd root` (use same password as head node)
     * Run the following commands to enable admin user to authenticate as root via SSH key
         * `su` (enter root password)
+        * `mkdir /root/.ssh`
         * `cat /home/username/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys` (where `username` is the admin's username)
 10. Configure DNS for shared Internet connection
     * Uncomment line starting with `#prepend domain-name-servers` from _/etc/dhcp/dhclient.conf_ and change server to '8.8.8.8' - line should look as follows
