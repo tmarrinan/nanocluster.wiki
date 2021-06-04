@@ -93,13 +93,21 @@
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
     * SSH from head node into compute node (adds node to list of known hosts)
         * Exit once successful
-9. Configure DNS for shared Internet connection
+9. Configure root SSH for admin to perform priviledged clustershell commands
+    * Run the following commands to set up root user
+        * `sudo -i`
+        * `exit`
+        * `sudo passwd root` (choose password)
+    * Run the following commands to enable admin user to authenticate as root via SSH key
+        * `su` (enter root password)
+        * `cat /home/username/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys` (where `username` is the admin's username)
+10. Configure DNS for shared Internet connection
     * Uncomment line starting with `#prepend domain-name-servers` from _/etc/dhcp/dhclient.conf_ and change server to '8.8.8.8' - line should look as follows
       ```
       prepend domain-name-servers 8.8.8.8;
       ```
     * Reboot
-10. Setup NTP time client
+11. Setup NTP time client
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
     * Add the following to _/etc/ntp.conf_ to base time off of head node's clock (change IP if necessary)
@@ -121,7 +129,7 @@
       ```
     * Restart NTP by running the following command
         * `sudo /etc/init.d/ntp restart`
-11. Configure shared X server
+12. Configure shared X server
     * Copy the line in _/etc/passwd_, _/etc/shadow_, and _/etc/group_ for user startup from head node to compute node
         * Line in _/etc/passwd_ should look something like:
 
@@ -144,7 +152,7 @@
           ExecStart=-/sbin/agetty -a startup --noclear %I $TERM
           ```
     * Reboot
-12. Add CUDA to all users' environments
+13. Add CUDA to all users' environments
     * Edit _/etc/environment_
         * Add `:/usr/local/cuda/bin` to end of PATH
         * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
