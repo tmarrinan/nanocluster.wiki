@@ -30,6 +30,7 @@
         * `sudo mv ~/glad/include/KHR /usr/local/include`
         * `sudo mv ~/glad/libglad.a /usr/local/lib`
         * `rm -rf ~/glad`
+    * FreeType: `sudo apt-get install libfreetype6 libfreetype6-dev`
 6. Switch from graphic mode to text-based mode
     * Run the following command
         * `sudo systemctl set-default multi-user.target`
