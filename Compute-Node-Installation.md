@@ -102,6 +102,7 @@
         * `su` (enter root password)
         * `mkdir /root/.ssh`
         * `cat /home/username/.ssh/id_rsa.pub >> /root/.ssh/authorized_keys` (where `username` is the admin's username)
+        * `exit`
 10. Configure DNS for shared Internet connection
     * Uncomment line starting with `#prepend domain-name-servers` from _/etc/dhcp/dhclient.conf_ and change server to '8.8.8.8' - line should look as follows
       ```
