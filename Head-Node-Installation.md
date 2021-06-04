@@ -144,14 +144,19 @@
     * Copy _~/.ssh/id_rsa.pub_ to _~/.ssh/authorized_keys_
     * Edit _/etc/pam.d/sshd_
         * Comment out 2 lines beginning with `session optional pam_motd.so` and line beinnging with `session optional pam_mail.so`
-9. Setup Internet Connection Sharing
+9. Configure root SSH for admin to perform priviledged clustershell commands
+    * Run the following commands to set up root user
+        * `sudo -i`
+        * `exit`
+        * `sudo passwd root` (choose password)
+10. Setup Internet Connection Sharing
     * Run the following commands to share Internet connection with compute nodes
         * `sudo iptables -t nat -A POSTROUTING -o eth1 -j MASQUERADE`
         * `sudo iptables -A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT`
         * `sudo iptables -A FORWARD -i eth0 -o eth1 -j ACCEPT`
         * `sudo sh -c 'iptables-save > /etc/iptables/rules.v4'`
     * Reboot
-10. Setup NTP time server
+11. Setup NTP time server
     * Run `sudo dpkg-reconfigure tzdata`
         * Select 'None of the above' --> 'UTC'
     * Add the following to _/etc/ntp.conf_ to provide your current local time as a default should you temporarily (or permanently) lose Internet connectivity
@@ -161,7 +166,7 @@
       ```
     * Restart NTP by running the following command
         * `sudo /etc/init.d/ntp restart`
-11. Create a dummy account (_startup_) for compute nodes that will automatically log in and start X
+12. Create a dummy account (_startup_) for compute nodes that will automatically log in and start X
     * Run the following commands
         * `sudo adduser startup` &emsp; choose a password (can leave other fields blank)
         * `su startup` &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; enter startup's password
@@ -188,7 +193,7 @@
         echo "already configured for x server at $DISPLAY"
       fi
       ```
-12. Add CUDA to all users' environments
+13. Add CUDA to all users' environments
     * Edit _/etc/environment_
         * Add `:/usr/local/cuda/bin` to end of PATH
         * Add line `LD_LIBRARY_PATH="/usr/local/cuda/lib64"`
