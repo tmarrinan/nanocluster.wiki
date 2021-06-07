@@ -30,4 +30,7 @@
           ln -s /usr/bin/mpif77.mpich ~/.local/bin/mpif77
           ln -s /usr/bin/mpif90.mpich ~/.local/bin/mpif90
           ln -s /usr/bin/mpifort.mpich ~/.local/bin/mpifort
+          ln -s /usr/bin/hydra_nameserver ~/.local/bin/hydra_nameserver
+          ln -s /usr/bin/hydra_persist ~/.local/bin/hydra_persist
+          ln -s /usr/bin/hydra_pmi_proxy ~/.local/bin/hydra_pmi_proxy
           ```
